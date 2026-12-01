@@ -1,13 +1,15 @@
+
 /* =========================
-   ESTILOS GENERALES
+   RESET Y ESTILOS GENERALES
    ========================= */
 
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
     font-family: "Abel", Arial, sans-serif;
     background-color: #F4F4F8;
     color: #22253B;
@@ -23,11 +25,8 @@ a {
     color: #6C63FF;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
     line-height: 1.2;
-    margin-top: 0;
 }
 
 h1 {
@@ -49,13 +48,30 @@ h3 {
 header {
     background-color: #171A2E;
     color: #F4F4F8;
-    padding: 24px 20px;
-    text-align: center;
+    padding: 24px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 header h1 {
-    margin-bottom: 18px;
     color: #E0B44C;
+    font-size: 2rem;
 }
 
 nav ul {
@@ -63,10 +79,8 @@ nav ul {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 18px;
+    gap: 12px;
     list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 nav a {
@@ -74,7 +88,7 @@ nav a {
     color: #F4F4F8;
     text-decoration: none;
     font-size: 1.1rem;
-    padding: 8px 12px;
+    padding: 10px 12px;
     border-radius: 5px;
 }
 
@@ -102,13 +116,20 @@ article {
     border-radius: 10px;
 }
 
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+}
+
 section h2,
 article h2 {
     color: #171A2E;
 }
 
 p {
-    margin-top: 0;
+    margin: 0;
 }
 
 /* =========================
@@ -151,17 +172,24 @@ figcaption {
 }
 
 /* =========================
-   PRODUCTOS
+   CATEGORÍAS Y PRODUCTOS
    ========================= */
 
-.productos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
     gap: 20px;
 }
 
-.productos article {
+.categorias article {
+    flex: 1 1 220px;
     margin-bottom: 0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 /* =========================
@@ -183,13 +211,30 @@ footer a {
    DISEÑO RESPONSIVE
    ========================= */
 
+@media (max-width: 850px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .marca {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    header nav ul {
+        justify-content: center;
+    }
+}
+
 @media (max-width: 600px) {
     header {
         padding: 20px 12px;
     }
 
     header h1 {
-        font-size: 2rem;
+        font-size: 1.7rem;
     }
 
     h2 {
@@ -197,9 +242,12 @@ footer a {
     }
 
     nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 10px;
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 8px;
     }
 
     main {
@@ -209,6 +257,10 @@ footer a {
 
     section,
     article {
-        padding: 18px;
+        padding: 20px;
+    }
+
+    .categorias {
+        flex-direction: column;
     }
 }
