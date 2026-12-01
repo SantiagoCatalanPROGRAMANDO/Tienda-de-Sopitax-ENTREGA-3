@@ -2,64 +2,52 @@
 
 ## Descripción del proyecto
 
-Tienda de TCG de Sopitax es un sitio web desarrollado con HTML5 que presenta una tienda dedicada a productos relacionados con los juegos de cartas coleccionables o TCG, su abreviación.
+Este proyecto consiste en el desarrollo de un sitio web para una tienda de Trading Card Games (TCG), llamada **Tienda de TCG de Sopitax**.
 
-El proyecto está organizado en diferentes páginas para facilitar la navegación y ofrecer información sobre la tienda, sus productos y sus medios de contacto.
+El sitio presenta información sobre la tienda, su historia, los productos disponibles, las categorías y los medios de contacto. También incluye una sección de preguntas frecuentes para facilitar la navegación de los usuarios.
 
-## Estructura de carpetas
+## Objetivo de la Entrega 3
 
-El proyecto está organizado de la siguiente manera:
+En esta entrega se trabaja sobre la distribución y organización de los elementos del sitio web mediante **Flexbox y propiedades de espaciado en CSS**.
+
+Se busca mejorar la presentación visual, la alineación de los componentes y la adaptación del diseño a diferentes tamaños de pantalla.
+
+## Tecnologías utilizadas
+
+- HTML5: estructura y contenido de las páginas.
+- CSS3: estilos, diseño y organización de los elementos.
+- Flexbox: distribución y alineación de los componentes.
+- Bootstrap 5: recursos de diseño y estilos complementarios.
+- Google Fonts: tipografía Abel.
+- GitHub: alojamiento y control de versiones del proyecto.
+
+## Estructura del proyecto
 
 ```text
-Tienda-de-Sopitax/
+Tienda-de-Sopitax-ENTREGA-3/
 │
-├── mi-proyecto/
-│   ├── index.html
-│   │
-│   ├── pages/
-│   │   ├── contacto.html
-│   │   ├── faq.html
-│   │   ├── historia.html
-│   │   └── productos.html
-│   │
-│   └── assets/
-│       ├── logo.jpg
-│       ├── historia.jpg
-│       ├── productos.jpg
-│       ├── telefijo.jpg
-│       └── faq.jpg
+├── index.html
+│
+├── pages/
+│   ├── contacto.html
+│   ├── faq.html
+│   ├── historia.html
+│   └── productos.html
+│
+├── styles/
+│   └── styles.css
+│
+├── assets/
+│   ├── faq.jpg
+│   ├── historia.jpg
+│   ├── logo.jpg
+│   ├── productos.jpg
+│   └── telefijo.jpg
 │
 └── README.md
 ```
 
-## Herramientas que utilicé
+## Trabajos realizados en esta entrega
 
-- HTML5.
-- Etiquetas semánticas.
-- Estructura de navegación mediante listas y enlaces.
-- Imágenes incorporadas mediante la etiqueta `img`.
-- Git y GitHub para el control de versiones.
-
-## Páginas del sitio
-
-- **Inicio:** página principal de la tienda.
-- **Historia:** información sobre la historia de la tienda.
-- **Productos:** presentación de los productos.
-- **Contacto:** información y medios de contacto.
-- **Preguntas frecuentes:** respuestas a consultas habituales.
-
-## Recursos visuales
-
-Las imágenes utilizadas están dentro de la carpeta `assets/`.
-
-## Cómo visualizar el proyecto localmente
-
-1. Descargar el repositorio desde GitHub mediante la opción **Code → Download ZIP**.
-2. Extraer el archivo ZIP.
-3. Abrir la carpeta `mi-proyecto`.
-4. Ejecutar el archivo `index.html` en un navegador web.
-5. Utilizar el menú de navegación para acceder a las diferentes páginas.
-
-## Autor
-
-Proyecto desarrollado por mi **Santiago Catalán**.
+- Incorporación de un reset universal mediante el selector `*`.
+- Implementación de Flexbox en la barra de navegación.
